@@ -58,9 +58,8 @@ Usage
 
 3. Enter an email or credential
 4. View breach exposure results<img width="1920" height="1080" alt="Screenshot 2026-12-16 191433" src="https://github.com/user-attachments/assets/e81eb4a2-4588-42d1-809c-f9064dd8f40a" />
-5. View History Tab to see the History <img width="1920" height="1080" alt="Screenshot 2026-12-16 191817" src="https://github.com/user-attachments/assets/875deee3-819f-4148-a92e-07fa55ccff02" />
-<img width="955" height="980" alt="Screenshot 2026-12-16 191752" src="https://github.com/user-attachments/assets/1ff3dd74-f97c-4cc7-b647-a9a3d185b5c7" />
-
+5. View History Tab to see the History <img width="955" height="980" alt="Screenshot 2026-12-16 191752" src="https://github.com/user-attachments/assets/1ff3dd74-f97c-4cc7-b647-a9a3d185b5c7" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-16 191817" src="https://github.com/user-attachments/assets/875deee3-819f-4148-a92e-07fa55ccff02" />
 Security Note
 This project is developed for educational and cybersecurity awareness purposes only. No real credentials should be exposed or misused.
 
